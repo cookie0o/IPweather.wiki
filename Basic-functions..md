@@ -19,7 +19,7 @@ command: `IPweather.get_weather(*)`
 ***
 
 # Example response:
-![image](https://user-images.githubusercontent.com/81589649/178064036-0c01a149-7246-4c23-bc7c-531155359fc9.png)
+`['Cloudy', 'South Holland', '17°C', '79%', '5km/h', 'Saturday 10:00 PM']`
 
 ***
 
