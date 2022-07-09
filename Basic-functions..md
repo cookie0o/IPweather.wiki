@@ -18,6 +18,11 @@ command: `IPweather.get_weather(*)`
 ***
 
 # Example response:
+
+- Get IP:  
+`xxx.xxx.xxx`
+
+- Get weather:
 `['Cloudy', 'South Holland', '17°C', '79%', '5km/h', 'Saturday 10:00 PM']`
 
 ***
