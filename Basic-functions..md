@@ -19,7 +19,7 @@ command: `IPweather.get_weather(*)`
 ***
 
 # Example response:
-https://user-images.githubusercontent.com/81589649/178064036-0c01a149-7246-4c23-bc7c-531155359fc9.png
+![image](https://user-images.githubusercontent.com/81589649/178064036-0c01a149-7246-4c23-bc7c-531155359fc9.png)
 
 ***
 
