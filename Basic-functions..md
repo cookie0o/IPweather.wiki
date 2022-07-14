@@ -4,7 +4,7 @@
 command: `from IPweather.IPweather import *`  
 
 - Get IP:  
-command: `get_IP()`  
+command: `get_ip()`  
 
 - Get weather by IP:  
 command: `weather.IP(IP‏‏, *)`     
